@@ -11,7 +11,7 @@ Home Page:
 ![](https://github.com/AvinashTgk/Assignment7/blob/master/Documentation/Home.PNG)
 
 Speech to text Converter Page:
-![](https://github.com/AvinashTgk/Assignment7/blob/master/Documentation/Home.PNG)
+![](https://github.com/AvinashTgk/Assignment8/blob/master/Documentation/speech2txt.PNG)
 
 Geo Location : Getting the coordinates of Latitude and Longitude
 ![](https://github.com/AvinashTgk/Assignment8/blob/master/Documentation/Screen%20Shot%202017-03-15%20at%209.09.33%20PM.png)
