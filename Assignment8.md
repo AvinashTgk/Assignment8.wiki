@@ -8,7 +8,7 @@ Register Page:
 ![](https://github.com/AvinashTgk/Assignment7/blob/master/Documentation/Register.PNG)
 
 Home Page:
-![](https://github.com/AvinashTgk/Assignment7/blob/master/Documentation/Home.PNG)
+![](https://github.com/AvinashTgk/Assignment8/blob/master/Documentation/home1.PNG)
 
 Speech to text Converter Page:
 ![](https://github.com/AvinashTgk/Assignment8/blob/master/Documentation/speech2txt.PNG)
